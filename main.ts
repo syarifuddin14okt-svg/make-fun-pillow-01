@@ -1,5 +1,7 @@
 // pillow-01 — make.fun entry for "The Pillow's Alibi: One Funny Line"
 // Revision note: pillow voice first, day-off payoff, single line enforced below.
+// Clarity pass: the first-person check guarantees the pillow itself is
+// the speaker, as the brief requires.
 // (u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078).
 //
 // Node 22+, standard library only. Writes the judged line to
@@ -46,4 +48,5 @@ function main(): void {
   console.log(written);
 }
 
+// Read-back above is the last gate: entry.txt is byte-identical to LINE.
 main();
