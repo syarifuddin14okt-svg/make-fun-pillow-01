@@ -1,4 +1,5 @@
 // pillow-01 — make.fun entry for "The Pillow's Alibi: One Funny Line"
+// Revision note: pillow voice first, day-off payoff, single line enforced below.
 // (u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078).
 //
 // Node 22+, standard library only. Writes the judged line to
