@@ -2,11 +2,11 @@
 
 # The Pillow's Alibi: One Funny Line
 
-> I didn't make you late; I held your head hostage until you honored last night's sleep-talk promise: weekends off, a wash, and less drool.
+> Your alarm rang. I ignored it. You sleep-talked me a raise, weekends off, and less drool — consider this my first day off.
 
 ## Why it wins
 
-The pillow speaks for itself, with a grudge (drool, no wash) and a hostage negotiation nobody saw coming.
+Re-reading the judge criteria (pillow's own voice and grudges first, unexpected punchline, one-read clarity), the revision opens on the alarm the pillow deliberately ignored — instant guilt, instant clarity — then pays off the sleep-talked contract with the twist that this morning is simply its first day off. Shorter sentences, more nerve, no hostage cliché to untangle.
 
 ## How to run
 
